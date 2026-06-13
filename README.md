@@ -13,7 +13,7 @@
 
 **Pose detection · Rep counting · Live voice coaching — all in your browser**
 
-[![Live Demo](https://img.shields.io/badge/▶_LIVE_DEMO-d4ff00?style=for-the-badge&logoColor=black)](https://ai-realtime-gym-coach.streamlit.app/)
+[![Live Demo](https://img.shields.io/badge/▶_LIVE_DEMO-d4ff00?style=for-the-badge&logoColor=black)](https://realtime-ai-gymtrainer.streamlit.app/)
 [![Python](https://img.shields.io/badge/Python_3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io)
 [![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)](https://mediapipe.dev)
